@@ -301,6 +301,11 @@
 
   - Featured tools: [九宫格切图](https://www.zxgj.cn/g/jiugongge), [快递单号查询](https://www.zxgj.cn/g/kuaidi), [利息计算器](https://www.zxgj.cn/g/lixi)
 
+- [mockaddress.com](https://mockaddress.com/) - mockaddress - 全球真实地址生成器
+ 
+  - * Featured tools: [美国免税州地址生成](https://mockaddress.com/), [香港中英文地址](https://mockaddress.com/hk-address/), [日本地址生成](https://mockaddress.com/jp-address/), [MAC地址生成](https://mockaddress.com/mac-address/)
+    
+
 <!--
 <https://www.danstools.com/>
 <https://github.com/gchq/CyberChef> <https://cyberchef.cn/>
